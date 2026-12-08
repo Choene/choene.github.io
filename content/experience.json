@@ -1,0 +1,198 @@
+[
+  {
+    "id": "imasfinance",
+    "employer": "iMasFinance",
+    "role": "Automation Developer (Python-based RPA)",
+    "start": "2025-03",
+    "end": "2026-07",
+    "dates": "Mar 2025 - Jul 2026",
+    "mode": "Remote",
+    "sector": "Financial services",
+    "overview": "Python backend automation for financial collections, customer communication, lending retention and vehicle finance processes, deployed to Kubernetes and monitored in production.",
+    "highlights": [
+      "Automated handling of unsuccessful collection outcomes, including failed-payment notifications that offer customers alternative payment options, helping prevent missed repayments and account arrears.",
+      "Built and maintained Python services automating outbound WhatsApp, SMS and email notifications, integrated with the o!Connect platform and ESB services.",
+      "Recorded every outbound communication and its outcome in PostgreSQL, giving the business an audit trail per financial account, and retried or followed up failed sends.",
+      "Built reusable SQL filters that select which customers each job acts on as accounts escalate from marketing to the pre-legal and legal stages, and combined the separate vehicle finance, unsecured and pension-backed retention processes into one maintainable job.",
+      "Built integrations that collect data from other systems, transform it and submit it to external APIs, including business document extraction and generation.",
+      "Set up machine-to-machine authorization with AWS Cognito and secure access to Microsoft 365 services through Azure AD.",
+      "Wrote pytest tests, monitored production jobs in Sentry and Grafana and traced failures to their cause. Deployed through GitLab CI, Helm and Kubernetes, with infrastructure in Pulumi."
+    ],
+    "tech": [
+      "Python",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Pydantic",
+      "AWS Cognito",
+      "Azure AD",
+      "Microsoft 365/Exchange",
+      "Pulumi",
+      "Helm",
+      "Kubernetes",
+      "GitLab CI",
+      "pytest",
+      "Sentry",
+      "Grafana",
+      "Postman",
+      "YouTrack"
+    ]
+  },
+  {
+    "id": "bmw",
+    "employer": "BMW Group",
+    "role": "Software Developer, Angular Frontend",
+    "start": "2024-07",
+    "end": "2024-10",
+    "dates": "Jul 2024 - Oct 2024",
+    "mode": "Hybrid",
+    "sector": "Automotive",
+    "overview": "Angular development on the BMW Customer Portal, which runs against Java Spring Boot backend services.",
+    "highlights": [
+      "Built and modernised Angular components in the BMW Customer Portal.",
+      "Built a competitor pricing data collection tool using MongoDB, Express, Angular and Node.js.",
+      "Worked with AWS architects on IAM roles and deployment auditing for GitHub Actions self-hosted runners on Windows servers, and structured GitHub repositories for CI/CD workflows.",
+      "Added analytics tracking across marketing, sales and after-sales applications.",
+      "Managed brand product pages in Adobe Experience Manager and email templates in Adobe Campaign Manager.",
+      "Used Anthropic Claude models through company access to refactor Angular components, trace bugs and write unit tests and documentation, reviewing every suggestion before it went into a pull request."
+    ],
+    "tech": [
+      "Angular",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Java Spring Boot (portal backend)",
+      "Adobe Experience Manager",
+      "Adobe Campaign Manager",
+      "GitHub Actions",
+      "AWS IAM",
+      "Jira",
+      "Anthropic Claude (Haiku, Sonnet and Opus)"
+    ]
+  },
+  {
+    "id": "telesure",
+    "employer": "Telesure Group Services (TIH)",
+    "role": "Software Developer, Full Stack",
+    "start": "2023-10",
+    "end": "2024-06",
+    "dates": "Oct 2023 - Jun 2024",
+    "mode": "Hybrid",
+    "sector": "Insurance",
+    "overview": "Full-stack .NET and Angular development for the group's short-term insurance brands: Auto & General, Budget, Dial Direct and Virseker.",
+    "highlights": [
+      "Built .NET REST APIs secured with JWT authentication, with Redis distributed caching to improve response times.",
+      "Helped move legacy insurance applications onto one shared Angular and .NET codebase.",
+      "Improved API integrations between the web and mobile platforms for the insurance brands.",
+      "Built a proof of concept for AI-assisted vehicle claims assessment: damage images in Blob Storage triggered event-driven Azure Functions that called Azure OpenAI, with infrastructure defined in Bicep.",
+      "Managed deployments through TeamCity and mentored junior and trainee developers on coding standards.",
+      "Agreed requirements with UX designers, database specialists and the IBM AS/400 team before building."
+    ],
+    "tech": [
+      "C#",
+      ".NET 8",
+      "ASP.NET Core Web API",
+      "Angular",
+      "SQL Server",
+      "Redis",
+      "Azure Functions",
+      "Blob Storage",
+      "Bicep",
+      "Azure DevOps",
+      "TeamCity",
+      "Azure OpenAI"
+    ]
+  },
+  {
+    "id": "dimension-data",
+    "employer": "Dimension Data (Britehouse Automotive, now Automate)",
+    "role": "Associate Software Applications Development Engineer, Full Stack",
+    "start": "2022-08",
+    "end": "2023-07",
+    "dates": "Aug 2022 - Jul 2023",
+    "mode": "Hybrid",
+    "sector": "Automotive",
+    "overview": "Built and supported .NET services for Toyota sales and after-sales systems, including MyToyota, e-Toyota, roadside assistance integration and dealer auction management.",
+    "highlights": [
+      "Worked hands-on with the team to upgrade services from .NET Core 3.1 to .NET 6, extract features from legacy monoliths into their own microservices on Docker and Kubernetes, and upgrade Angular front ends.",
+      "Rewrote slow T-SQL queries and stored procedures and removed redundant calls, reducing system load and loading times.",
+      "Connected services through RabbitMQ for external lead collection and auction status updates, and streamlined lead data collection and dashboard management.",
+      "Worked on auction status management in the dealer auction system, refining how auctions moved between states.",
+      "Improved support screens so the call centre team could see and resolve user issues faster.",
+      "Wrote YAML pipelines in Azure DevOps and resolved escalated production issues within Agile sprints."
+    ],
+    "tech": [
+      "C#",
+      ".NET Core 3.1 to .NET 6",
+      "SQL Server",
+      "T-SQL",
+      "RabbitMQ",
+      "Docker",
+      "Kubernetes",
+      "Azure DevOps",
+      "GitLab",
+      "MSTest",
+      "Angular"
+    ]
+  },
+  {
+    "id": "cyintecs",
+    "employer": "CYiNTECS (own software consultancy)",
+    "role": "Software Engineer, Full Stack",
+    "start": "2020-08",
+    "end": "2022-07",
+    "dates": "Aug 2020 - Jul 2022",
+    "mode": "Remote",
+    "sector": "Consultancy",
+    "overview": "Full-stack delivery for client projects with ASP.NET Core, Angular and Azure, including the MAS Private Auction Manager.",
+    "highlights": [
+      "Built the MAS Private Auction Manager with an ASP.NET Core Web API and an Angular front end.",
+      "Implemented sign-in with Azure Active Directory (Entra ID), kept secrets in Azure Key Vault and implemented end-to-end encryption for sensitive data, keeping client applications in line with data protection standards.",
+      "Optimised SQL Server structures and API performance for real-time inventory management, and built e-commerce inventory integrations with Entity Framework.",
+      "Built real-time features with ASP.NET Core SignalR, pushing live updates from the API to Angular clients.",
+      "Deployed backend services to Azure Functions and automated testing and deployment with GitHub Actions.",
+      "Worked on Java Spring Boot services for client projects alongside the .NET work."
+    ],
+    "tech": [
+      "C#",
+      "ASP.NET Core 3.1 Web API",
+      "Entity Framework",
+      "SQL Server",
+      "Angular",
+      "Azure Functions",
+      "Azure AD",
+      "Key Vault",
+      "SignalR",
+      "GitHub Actions",
+      "xUnit",
+      "Java Spring Boot"
+    ]
+  },
+  {
+    "id": "freelance",
+    "employer": "Freelance",
+    "role": "Web and Application Developer",
+    "start": "2018-05",
+    "end": "2020-07",
+    "dates": "May 2018 - Jul 2020",
+    "mode": "Remote",
+    "sector": "Freelance",
+    "overview": "Websites and web applications for clients, from requirements through hosting and support.",
+    "highlights": [
+      "Built websites and web applications for clients, including Mose Art Studio and Index Dex.",
+      "Built server-side features and database integrations using C#/.NET with ADO.NET, PHP Laravel and MySQL.",
+      "Managed Linux cPanel and Windows hosting, client requirements, timelines and ongoing support."
+    ],
+    "tech": [
+      "C#",
+      ".NET",
+      "ADO.NET",
+      "PHP Laravel",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "MySQL",
+      "Git"
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+{
+  "intro": "Independent engineering work undertaken alongside my professional career.",
+  "featured": [
+    {
+      "id": "easyquo",
+      "name": "EasyQuo.com",
+      "tagline": "Multi-tenant quote-to-cash platform",
+      "kind": "Independent engineering project",
+      "period": "Oct 2024 - present",
+      "role": "Full-stack software developer (own product): design, development and deployment",
+      "summary": "A multi-tenant web application that takes small and service businesses from quotation through invoice and payment to receipt, with customer management, notifications and Paystack payments.",
+      "architecture": "React and TypeScript front end, FastAPI (Python) REST API with SQLAlchemy, PostgreSQL, Paystack as the payment service provider with verified webhooks, lightweight background workers, Cloudflare R2 (S3-compatible) object storage behind a provider abstraction, containerised with Docker on a Linux server and fronted by Cloudflare (DNS, CDN, WAF).",
+      "sections": [
+        {
+          "heading": "Capabilities",
+          "status": "implemented",
+          "items": [
+            "Quotations, invoices, payments, receipts and customer management.",
+            "Paystack payment service provider integration in production: subscription billing, payment processing and payment status management.",
+            "Claude API integration that drafts customer communications, including payment reminders, in production.",
+            "Docker deployment on a Linux server, including releases, configuration and server maintenance, with uploaded assets in Cloudflare R2 (S3-compatible) public and private buckets. Private files are reachable only through the backend."
+          ]
+        },
+        {
+          "heading": "Engineering challenges",
+          "status": "challenge",
+          "items": [
+            "Tenant isolation: tenant-level access control so each business can only see and change its own records, with authentication on every API.",
+            "Document workflow integrity: status rules and validation at each step from quote to receipt.",
+            "Payment integrity: webhook handling with transaction verification, idempotency controls and payment failure handling.",
+            "Reliable background processing for payment and customer notification workflows.",
+            "Abuse protection: Cloudflare Turnstile on public signup, login and contact endpoints, verified server-side and failing closed in production, with retries only on connection failures so a single-use token is never replayed, alongside rate limiting."
+          ]
+        },
+        {
+          "heading": "AI layer",
+          "status": "in-development",
+          "items": [
+            "Plain-language questions, summaries, analytics and drafted follow-up actions over a business's own data. The AI reads only through tenant-scoped API calls that enforce authentication and authorisation, so it can only reach the authorised business's records. Working in development, not yet released."
+          ]
+        }
+      ],
+      "tech": ["Python", "FastAPI", "SQLAlchemy", "React", "TypeScript", "PostgreSQL", "Paystack", "Docker", "Cloudflare", "Cloudflare R2", "Cloudflare Turnstile", "Anthropic Claude API"],
+      "links": [
+        { "label": "easyquo.com", "href": "https://easyquo.com" }
+      ]
+    },
+    {
+      "id": "arcane",
+      "name": "Arcane Lab",
+      "tagline": "Quantitative trading and financial systems research",
+      "kind": "Research project",
+      "period": "Aug 2026 - present",
+      "role": "Founder and sole developer",
+      "summary": "A research project working towards a quantitative trading system, built in deliberate stages and starting with the decision engine: a C#/.NET 10 engine that evaluates market conditions against configurable strategy and risk rules and can decide not to act, supported by Python research workflows and an ASP.NET Core application layer. It does not trade live, and no strategy has yet qualified.",
+      "sections": [
+        {
+          "heading": "Built and tested",
+          "status": "implemented",
+          "items": [
+            "Decision and risk contracts: every proposed action is checked against defined rules before a plan is produced, with an explicit no-trade outcome.",
+            "Deterministic research pipeline in which each step's output is linked to the next by a SHA-256 hash, so results can be re-run and verified.",
+            "Read-only market-data and account observation from MetaTrader 5 demo terminals, behind a data-quality gate.",
+            "ASP.NET Core control-plane API with ASP.NET Identity (sessions, account lockout, anti-forgery protection and rate limiting), capability-based access grants and revocations, and an audit log, with PostgreSQL through EF Core and an OpenAPI-generated React 19 client.",
+            "Python research processes run under .NET supervision. Tested with xUnit, Testcontainers, pytest, Vitest and Playwright in GitHub Actions."
+          ]
+        },
+        {
+          "heading": "Engineering challenges",
+          "status": "challenge",
+          "items": [
+            "Separating research from production: findings reach the application only as verified, digest-checked bundles, never as live behaviour.",
+            "Keeping strategies advisory: they propose, risk decisions gate every proposal, and no trade is always a valid outcome.",
+            "Supervising Python research and connector processes from a .NET host."
+          ]
+        },
+        {
+          "heading": "Ongoing research and integration",
+          "status": "in-development",
+          "items": [
+            "Evaluating strategy hypotheses on historical data. Results so far are inconclusive or not favourable, and nothing has been promoted into trading behaviour.",
+            "Event-driven order lifecycle management on the MetaTrader 5 client terminal, including cancellation handling and failure recovery, with execution safety mechanisms: order state tracking, idempotency and an auditable record of every decision and order event. Tested against stand-in terminals, not yet exercised at a broker.",
+            "Market data acquisition and processing workflows that feed the Python research pipeline, to investigate strategies across financial instruments.",
+            "Building the .NET 10 backend APIs that the application's front-end components connect to."
+          ]
+        },
+        {
+          "heading": "Not yet in place",
+          "status": "planned",
+          "items": [
+            "A research-qualified strategy, strategy-driven trade planning and risk evaluation, and live market state connected to decisions. No order has been sent to a broker, and live trading is not authorised."
+          ]
+        }
+      ],
+      "statusNote": "Status reflects the project documentation as of 30 November 2026. Source code is private and not published.",
+      "tech": ["C#", ".NET 10", "ASP.NET Core", "ASP.NET Identity", "EF Core", "PostgreSQL", "Python", "React 19", "TypeScript", "OpenAPI", "Docker", "xUnit", "Testcontainers", "pytest", "Vitest", "Playwright", "GitHub Actions", "MetaTrader 5 (MT5)"],
+      "links": []
+    }
+  ],
+  "earlierHeading": "Selected earlier work",
+  "earlier": [
+    {
+      "name": "MAS Private Auction Manager",
+      "context": "CYiNTECS, 2020 to 2022",
+      "description": "ASP.NET Core Web API and Angular application with Entra ID sign-in and secrets in Azure Key Vault. Client work, so no public link.",
+      "tech": ["ASP.NET Core", "Angular", "Azure AD", "Key Vault"]
+    },
+    {
+      "name": "Enterprise application modernisation",
+      "context": "Dimension Data and Telesure, 2022 to 2024",
+      "description": "Team work upgrading services from .NET Core 3.1 to .NET 6, extracting microservices from legacy monoliths, upgrading Angular front ends and moving legacy insurance applications onto one shared Angular and .NET codebase.",
+      "tech": [".NET", "Angular", "Docker", "Kubernetes"]
+    },
+    {
+      "name": "Collections and retention automation",
+      "context": "iMasFinance, 2025 to 2026",
+      "description": "Automated financial collections, including unsuccessful collection outcomes and failed-payment notifications offering customers alternative payment options. Combined separate vehicle finance, unsecured and pension-backed retention processes into one maintainable job, with a PostgreSQL audit trail of every outbound communication.",
+      "tech": ["Python", "PostgreSQL", "Kubernetes"]
+    },
+    {
+      "name": "Paystack payments and webhook integration",
+      "context": "EasyQuo.com, in production",
+      "description": "Paystack integrated as the payment service provider for subscription billing, payment processing and payment status management. Webhook handling verifies each transaction, applies idempotency controls against duplicate events and handles payment failures.",
+      "tech": ["Paystack", "Webhooks", "FastAPI", "PostgreSQL"]
+    },
+    {
+      "name": "AI-drafted payment reminders",
+      "context": "EasyQuo.com, AI beta",
+      "description": "Deterministic rules rank overdue invoices by amount, days overdue, payment history and time since last contact, so the business knows who to chase. The Claude API then drafts the reminder for email, SMS or WhatsApp in a chosen tone, with template variables so invoice figures come from the backend, never the model. Nothing is sent until the user reviews and approves it.",
+      "tech": ["Anthropic Claude API", "FastAPI", "Pydantic", "React"]
+    },
+    {
+      "name": "AI-assisted claims assessment proof of concept",
+      "context": "Telesure, 2023 to 2024",
+      "description": "Proof of concept only: vehicle damage images in Blob Storage triggered Azure Functions that sent them to Azure OpenAI for assessment, with infrastructure in Bicep.",
+      "tech": ["Azure Functions", "Azure OpenAI", "Blob Storage", "Bicep"]
+    },
+    {
+      "name": "Visual Market eCommerce",
+      "context": "Personal project, 2020, last updated December 2020",
+      "description": "An unfinished eCommerce store built with .NET Core 3.1, EF Core and SQL Server. Public repository.",
+      "tech": ["C#", "ASP.NET Core", "EF Core", "SQL Server"],
+      "href": "https://github.com/Choene/Visual-Market-eCommerce"
+    }
+  ]
+}

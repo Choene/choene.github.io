@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://choene.github.io/sitemap.xml

@@ -1,0 +1,18 @@
+{
+  "intro": "Grouped by area and drawn from the systems described above, with no self-assigned ratings.",
+  "groups": [
+    { "name": "Languages", "items": ["C#", "Python", "TypeScript", "JavaScript", "SQL"], "note": "C# from .NET Core 3.1 to .NET 10. Working exposure to Java (Spring Boot) and PHP (Laravel)." },
+    { "name": "Backend", "items": ["ASP.NET Core Web API", "FastAPI", "Entity Framework", "SQLAlchemy", "ADO.NET", "Pydantic", "Celery", "Node.js", "Background processing", "Job scheduling"] },
+    { "name": "APIs and integration", "items": ["REST API design", "OpenAPI/Swagger", "Webhooks", "RabbitMQ", "ESB (o!Connect)", "Microsoft 365/Exchange", "SignalR", "Postman"], "note": "Request validation and consistent error handling as part of every API contract." },
+    { "name": "Frontend", "items": ["Angular", "React", "HTML", "CSS", "Tailwind", "Bootstrap"] },
+    { "name": "Databases", "items": ["SQL Server", "PostgreSQL", "Azure SQL", "MySQL", "MongoDB", "Redis"], "note": "T-SQL, stored procedures, query tuning and caching strategies." },
+    { "name": "Cloud and DevOps", "items": ["Azure", "AWS", "Docker", "Kubernetes", "CI/CD", "Helm", "Pulumi", "Bicep", "Azure DevOps", "GitHub Actions", "GitLab CI", "TeamCity", "Cloudflare DNS", "Cloudflare CDN", "Cloudflare R2", "S3-compatible object storage"], "note": "Azure: App Service, Functions, Entra ID, Key Vault, Blob Storage. AWS: Cognito, IAM. Cloudflare: DNS, CDN, WAF, R2 object storage (S3-compatible) and Turnstile, used in EasyQuo." },
+    { "name": "Architecture", "items": ["SOLID", "Clean Architecture", "DDD", "CQRS", "Repository and Unit of Work", "Dependency injection", "Microservices", "Monolith-to-microservices refactoring", "Event-driven design"] },
+    { "name": "Testing and reliability", "items": ["xUnit", "pytest", "MSTest", "Vitest", "Playwright", "Testcontainers", "Mocking", "Structured logging", "Correlation IDs", "Health checks", "Sentry", "Grafana", "Root-cause analysis"] },
+    { "name": "Security", "items": ["Authentication", "Role- and permission-based authorisation", "JWT and OAuth", "Entra ID", "AWS Cognito", "Azure Key Vault", "Secure API design", "Input validation", "OWASP awareness", "Cloudflare WAF", "Cloudflare Turnstile", "Rate limiting", "Argon2id password hashing", "CORS and CSRF protection", "Security headers (HSTS)"], "note": "Turnstile bot protection, rate limiting, password hashing and security headers applied in EasyQuo." },
+    { "name": "AI-assisted engineering", "items": ["Claude Code", "Codex", "Model Context Protocol (MCP)", "CodeRabbit", "SonarQube", "LLM API integrations", "Azure OpenAI", "Anthropic Claude API"], "note": "MCP servers used with Claude Code, including SonarQube and Meta developer tooling." },
+    { "name": "Financial and trading systems", "items": ["Collections automation", "Customer retention automation", "Paystack", "Payment webhooks", "Transaction verification", "Subscription billing", "Idempotency controls", "Audit logging", "MetaTrader 5 integration", "Market data processing", "Order lifecycle management"], "note": "Collections and retention at iMasFinance, Paystack payments in EasyQuo, MetaTrader 5 research in Arcane Lab." },
+    { "name": "Delivery and documentation", "items": ["Agile Scrum", "Sprint-based delivery", "Code reviews", "Release planning", "Jira", "YouTrack", "Technical documentation", "Runbooks", "UML and flow diagrams (draw.io)", "Release notes"] },
+    { "name": "Platforms and tooling", "items": ["Adobe Experience Manager", "Adobe Campaign Manager", "Optimizely (EPiServer)", "Power Apps", "Power Automate", "Linux server administration", "WSL", "Windows Server", "Git", "Visual Studio", "VS Code", "PyCharm"] }
+  ]
+}

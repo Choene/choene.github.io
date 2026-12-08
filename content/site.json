@@ -1,0 +1,125 @@
+{
+  "name": "Choene Chokoe",
+  "url": "https://choene.github.io/",
+  "pageTitle": "Choene Chokoe | Senior Software Engineer | C#/.NET, Python, Angular, Cloud",
+  "role": "Senior Software Engineer",
+  "description": "Choene Chokoe is a senior software engineer with 8+ years of experience in C#/.NET, Python, Angular, SQL Server, PostgreSQL, Azure and AWS across insurance, financial services and automotive. Based in Centurion, South Africa.",
+  "location": "Centurion, Gauteng, South Africa",
+  "email": "chokoe.choene@outlook.com",
+  "copyrightYear": 2026,
+  "links": {
+    "github": "https://github.com/Choene",
+    "linkedin": "https://www.linkedin.com/in/choene-chokoe/",
+    "cv": null
+  },
+  "availability": "Available for software engineering opportunities",
+  "availabilityNote": "Immediately available.",
+  "hero": {
+    "eyebrow": "Enterprise software engineer, Centurion, South Africa",
+    "intro": "Senior software engineer with 8+ years of enterprise experience across insurance, financial services and automotive, designing and building backend services, REST APIs, integrations and Angular front ends, mainly in C#/.NET and Python with SQL Server and PostgreSQL, on Azure and AWS.",
+    "highlights": [
+      "8+ years of software engineering experience, since 2018",
+      "Backend, integration and platform engineering",
+      "C#/.NET, Angular, Python, SQL, Azure and AWS",
+      "APIs, system integrations, payments, automation and AI integration",
+      "Production reliability, testing and secure software engineering"
+    ],
+    "facts": [
+      {
+        "value": "8+",
+        "label": "years of engineering, since 2018"
+      },
+      {
+        "value": "3",
+        "label": "sectors: insurance, automotive, financial services"
+      },
+      {
+        "value": "6",
+        "label": "engineering roles, 2018 to 2026"
+      }
+    ],
+    "employersLabel": "Recent employers",
+    "employers": [
+      "iMasFinance",
+      "BMW Group",
+      "Telesure Group Services",
+      "Dimension Data (Britehouse Automotive)"
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I am a software engineer with 8+ years of experience building and modernising enterprise systems, mainly in C#/.NET, Angular and Python, across insurance, automotive and financial services. The work centres on backend services, APIs, system integrations, automation and cloud deployment, with the testing, monitoring and security that production systems need.",
+      "I began in 2018 as a freelance web and application developer, then spent two years delivering ASP.NET Core and Angular client projects on Azure through my own consultancy, CYiNTECS. Since 2022 I have worked in larger engineering teams: Toyota sales and after-sales systems at Dimension Data (Britehouse Automotive), short-term insurance brands at Telesure Group Services, the BMW Customer Portal, and collections, customer communication and retention automation at iMasFinance.",
+      "Much of that work was modernisation and integration: .NET upgrades, extracting microservices from monoliths, consolidating applications onto shared Angular and .NET codebases, and connecting platforms. I have also mentored junior and trainee developers.",
+      "Alongside my career I work on independent engineering projects, summarised under Product Development."
+    ],
+    "interestsHeading": "Current interests",
+    "interests": [
+      "Software architecture and technical ownership",
+      "Cloud engineering and infrastructure as code",
+      "Automation and reliable background processing",
+      "AI-assisted engineering with review, tests and CI around it"
+    ]
+  },
+  "approach": {
+    "intro": "How I work, based on the systems I have shipped and supported.",
+    "items": [
+      {
+        "title": "Requirements and system design",
+        "body": "I agree requirements with the people who own them before building. At Telesure that meant working with UX designers, database specialists and the IBM AS/400 team. I record design decisions in architecture decision records on my own projects, and document systems with UML and flow diagrams (draw.io), runbooks and release notes."
+      },
+      {
+        "title": "Maintainable code and architecture",
+        "body": "SOLID principles, dependency injection, the Repository and Unit of Work patterns and Clean Architecture with DDD. Experience includes refactoring legacy .NET monoliths into microservices."
+      },
+      {
+        "title": "Unit and integration testing",
+        "body": "xUnit, MSTest and pytest with mocking for logic, with Testcontainers, Vitest and Playwright added on current projects, and automated test runs in CI (GitHub Actions on current projects)."
+      },
+      {
+        "title": "Code review and production reliability",
+        "body": "Code review and release planning as standard practice. Structured logging with correlation IDs, health checks, Sentry and Grafana, and database audit records of processed and failed transactions, so production failures can be traced to a cause."
+      },
+      {
+        "title": "Secure development",
+        "body": "Authentication on every API with role- and permission-based access checks, JWT and OAuth, Entra ID and AWS Cognito, secrets in Azure Key Vault, tenant-scoped access, input validation, rate limiting, bot protection with Cloudflare Turnstile and OWASP secure coding practices. AI services are treated like any other external dependency: least-privilege access, keys in Key Vault, and no credentials or customer personal data in prompts, in line with POPIA."
+      },
+      {
+        "title": "AI assistance with independent verification",
+        "body": "I use Claude Code daily for multi-file design reasoning, bug tracing and pair programming, and Codex for well-scoped generation and refactoring. The agents work from repository rulebooks (CLAUDE.md, AGENTS.md) and project skills, design decisions go into architecture decision records, and each change into an implementation record, so every AI-assisted change can be traced. I make the design, architecture and implementation decisions, and I review and understand every change myself; it is then tested and passed through CodeRabbit, SonarQube and CI before merge."
+      }
+    ]
+  },
+  "education": [
+    {
+      "title": "Bachelor of Science in Information Technology (NQF 7)",
+      "institution": "Richfield Graduate Institute of Technology",
+      "detail": "Specialisation: Systems Development",
+      "year": "2019"
+    },
+    {
+      "title": "FET Certificate: Information Technology, Technical Support (NQF 4)",
+      "institution": "PC Training and Business College (now Richfield)",
+      "detail": "Specialisation: PC Engineering",
+      "year": "2015"
+    }
+  ],
+  "learning": {
+    "heading": "Continuing learning",
+    "items": [
+      "IBM AI Engineering Professional Certificate, Coursera (in progress): machine learning, deep learning, LLMs, RAG and AI agents",
+      "Harvard CS50: Introduction to Artificial Intelligence with Python, edX",
+      "Harvard CS50: Introduction to Programming with Python, edX",
+      "Software Architecture and Clean Code Design in OOP, Udemy",
+      "C# .NET Core and EF Core 5: Code First and Database First bootcamp, Udemy",
+      "Blazor, .NET Core Web API and SQL Server full-stack application, Udemy",
+      "Essential SQL: Stored Procedures in T-SQL, Udemy",
+      "MySQL Database Development Mastery, Udemy"
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "intro": "I am available for relevant software engineering opportunities. Email is the quickest route, or use the form. I continue to work on independent engineering projects alongside my career.",
+    "formAction": "https://formspree.io/f/xnqylbyl"
+  }
+}
